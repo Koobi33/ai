@@ -1,5 +1,12 @@
 # ai
 
+## 7.0.187
+
+### Patch Changes
+
+- db4d3bd: fix(ai): call speech translation, video, and reranking model factories with the default provider as their receiver when resolving model IDs, so class-based providers that read instance state no longer fail
+- 317a048: fix(ai): attach the provider error as the `cause` of `NoTranscriptGeneratedError` and `NoTranslationGeneratedError` when a streaming transcription or translation ends without a result after an error part, so result promise consumers can tell a provider failure from audio that produced no output
+
 ## 7.0.186
 
 ### Patch Changes
